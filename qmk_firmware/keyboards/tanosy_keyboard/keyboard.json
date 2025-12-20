@@ -4,6 +4,7 @@
     "maintainer": "Auto-KDK",
     "bootloader": "rp2040",
     "diode_direction": "COL2ROW",
+    "debounce": 10,
     "features": {
         "bootmagic": true,
         "command": false,
